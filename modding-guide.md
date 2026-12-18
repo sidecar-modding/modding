@@ -149,11 +149,4 @@ space at the end, and no reserved names such as `con` or `nul`.
 
 ## When the game changes
 
-A function that will be removed one day keeps working for a while. The log, your editor and `sidecar-mod check` then say
-what to use instead.
-
-## Checking a mod
-
-`sidecar-mod new game.json Mods my-mod` starts a mod and sets up autocomplete in VS Code.
-`sidecar-mod check game.json Mods` finds many mistakes without starting the game. The game's developers publish
-`game.json`.
+A function that will be removed one day keeps working for a while. The log then says what to use instead.

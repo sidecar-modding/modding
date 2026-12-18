@@ -1,0 +1,8 @@
+{
+  "id": "golden-hero",
+  "name": "Golden Hero",
+  "description": "Changes how the heroes look and nothing else, so it works in any lobby.",
+  "version": "1.0.0",
+  "entry": "main.lua",
+  "capabilities": ["hero.set_look"]
+}

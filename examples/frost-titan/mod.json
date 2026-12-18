@@ -1,0 +1,8 @@
+{
+  "id": "frost-titan",
+  "name": "Frost Titan",
+  "description": "A slow giant made of ice. Uses a model from the Frost Pack, so you need to own that DLC.",
+  "version": "1.0.0",
+  "entry": "main.lua",
+  "capabilities": ["enemies.add"]
+}

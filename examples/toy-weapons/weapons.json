@@ -1,0 +1,4 @@
+[
+  { "id": "water_pistol", "name": "Water Pistol", "color": "#4cc9f0", "damage": 3, "shots_per_second": 12, "spread": 10 },
+  { "id": "ball_launcher", "name": "Ball Launcher", "color": "#f9c74f", "damage": 45, "shots_per_second": 0.8, "pierce": 5 }
+]

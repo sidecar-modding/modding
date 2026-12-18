@@ -1,0 +1,13 @@
+{
+  "id": "big-waves",
+  "name": "Big Waves",
+  "description": "More enemies, as tough as you like.",
+  "version": "2.0.1",
+  "entry": "main.lua",
+  "capabilities": ["waves.scale", "world.spawn", "hud.message"],
+  "settings": [
+    { "name": "amount", "label": "Number of enemies", "type": "number", "min": 1, "max": 4, "default": 2 },
+    { "name": "toughness", "label": "Enemy health", "type": "choice", "options": ["Soft", "Normal", "Hard"], "default": "Normal" },
+    { "name": "ambush", "label": "Ambush every third wave", "type": "toggle", "default": true }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "id": "more-weapons",
+  "name": "More Weapons",
+  "description": "Adds the weapons from content packs. Anyone can make a pack, without writing code.",
+  "version": "1.0.0",
+  "entry": "main.lua",
+  "capabilities": ["weapons.add"]
+}

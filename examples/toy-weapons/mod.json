@@ -1,0 +1,7 @@
+{
+  "id": "toy-weapons",
+  "name": "Toy Weapons",
+  "description": "A content pack for More Weapons. It contains no code.",
+  "version": "1.0.0",
+  "content_for": "more-weapons"
+}

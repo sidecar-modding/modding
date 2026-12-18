@@ -1,0 +1,11 @@
+{
+  "id": "slime-family",
+  "name": "Slime Family",
+  "description": "Adds a big slime. Defeat it and its children come for you.",
+  "version": "1.0.0",
+  "entry": "main.lua",
+  "capabilities": ["enemies.add", "world.spawn", "hud.message"],
+  "settings": [
+    { "name": "children", "label": "Children per slime", "type": "number", "min": 1, "max": 6, "default": 3 }
+  ]
+}
